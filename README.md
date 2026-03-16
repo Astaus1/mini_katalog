@@ -23,7 +23,7 @@ Dart SDK
 Android Studio veya Xcode (Emülatör kullanımı için) 
 ⚙️ Kurulum ve Çalıştırma Adımları
 Bu depoyu (repository) klonlayın:
-Bashgit clone [GITHUB_REPO_URL_BURAYA_GELECEK]
+Bashgit clone https://github.com/Astaus1/mini_katalog
 Proje dizinine gidin:
 Bashcd mini_katalog
 Gerekli paketleri yükleyin:
