@@ -12,14 +12,14 @@ Dinamik Arama: Ürün ismiyle anlık filtreleme yapabilen arama çubuğu.
 Sepet Sistemi: Ürünlerin sepete eklenmesi, görüntülenmesi ve sepetten çıkarılması işlemlerinin simülasyonu.
 Temiz Kod Yapısı: Modeller ve ekranlar için ayrılmış, düzenli klasörleme yapısı.
 🛠 Kullanılan Teknolojiler
-Framework: Flutter
-Dil: Dart 
+Framework: Flutter 3.41.4
+Dil: Dart 3.11.1
 Geliştirme Ortamı: Visual Studio Code 
 Tasarım: Material Design 
 📋 Gereksinimler
 Uygulamayı yerel ortamınızda çalıştırmak için aşağıdaki kurulumların yapılmış olması gerekir:
-Flutter SDK (Sürüm: 3.27.0 veya üzeri tavsiye edilir)
-Dart SDK 
+Flutter SDK (Sürüm: 3.41.4)
+Dart SDK (Sürüm: 3.11.1)
 Android Studio veya Xcode (Emülatör kullanımı için) 
 ⚙️ Kurulum ve Çalıştırma Adımları
 Bu depoyu (repository) klonlayın:
